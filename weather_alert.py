@@ -3,7 +3,7 @@ import requests
 import smtplib
 from email.message import EmailMessage
 
-iAPI_KEY = os.environ["WEATHER_API_KEY"]
+API_KEY = os.environ["WEATHER_API_KEY"]
 EMAIL = os.environ["EMAIL_ADDRESS"]
 PASSWORD = os.environ["EMAIL_PASSWORD"]
 
